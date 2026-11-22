@@ -2,9 +2,13 @@
 
 A planner for two people whose working hours don't line up. It puts both schedules side by side, finds the hours you're both free, and keeps plans, notes, moods and ideas for your time together in one place. It installs on your phone as "Yui & Kai".
 
-![The Today, Calendar, Dates and Us views](screenshots/overview.png)
+<p>
+  <img src="screenshots/calendar.png" width="260" alt="Calendar view: shifts and sleep for both people across the month, and the hours you're both free on the selected day">
+  &nbsp;
+  <img src="screenshots/dates.png" width="260" alt="Dates view: the free time you share over the next three weeks, and the plans coming up">
+</p>
 
-*The screenshots use made-up data.*
+*The Calendar and Dates views, with made-up data.*
 
 ## What it does
 
